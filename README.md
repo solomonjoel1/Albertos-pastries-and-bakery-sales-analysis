@@ -1,22 +1,4 @@
-[Alberto's Pastries & Bakery: Sales Performance Report](https://claude.ai/artifact/2WfLEpGrxbQF6cCDMGAPBX). Now filling the executive summary.
 
-Executive summary is in. Now the KPI overview.
-
-Now the recommendations page.
-
-Now the trend chart for section 3.
-
-Section 3 renders cleanly. Now the breakdown charts for section 4.
-
-One chart failed on a reserved variable name. Fixing it, and moving the country chart's note clear of the axis line.
-
-Checking the other two section 4 charts.
-
-[Alberto's Pastries & Bakery: Sales Performance Report](https://claude.ai/artifact/2WfLEpGrxbQF6cCDMGAPBX) is ready; edit it inline or comment, and I left one question about the currency.
-
-**To get the PDF:** I can't send you the file directly. Open the doc, tap **Share** (or ⋯ beside the title on desktop), choose **Export**, then **PDF**. If you don't see Export in the phone app, open the link in a browser.
-
-Here is the updated README. I haven't seen your Dashboard folder, so adjust the image file names to match:
 
 ````markdown
 # Alberto's Pastries & Bakery: Sales Analysis (2016–2019)
